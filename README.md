@@ -10,12 +10,6 @@ Proyecto Java Swing + Maven + MySQL, organizado por capas MVC. La lista de esper
 ## Configurar conexión
 La aplicación no contiene credenciales. Define estas variables de entorno antes de iniciar NetBeans (o en la configuración de ejecución):
 
-| Variable | Ejemplo local |
-|---|---|
-| `LIMONADA_DB_URL` | `jdbc:mysql://localhost:3306/limonada?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true` |
-| `LIMONADA_DB_USER` | `root` |
-| `LIMONADA_DB_PASSWORD` | contraseña de MySQL |
-
 Si no defines variables, usa localhost:3306/limonada, usuario `root` y contraseña vacía. Para Railway usa la URL JDBC de tu instancia y credenciales en las variables, nunca las subas a GitHub.
 
 ## Abrir en NetBeans
